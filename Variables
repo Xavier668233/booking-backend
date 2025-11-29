@@ -1,0 +1,6 @@
+PORT=3000
+DATABASE=/mnt/data/bookings.db
+ADMIN_TOKEN=levador_admin_2025
+FRONTEND_ORIGIN=*
+STRIPE_SECRET_KEY=pk_test_51SYgE4EVqNQZ6PyoXLwQD9phKshgfJUDKDEQlcuSDXq0wrwOOyo4ufCHo1fuYteBvVCzQVEganJNbxy5VCPZzytV00wN7IuMG2
+STRIPE_WEBHOOK_SECRET=à remplir après création du webhook
